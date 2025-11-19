@@ -27,11 +27,9 @@ def get_datetaken(img_path):
                 timestamp = os.path.getmtime(img_path)
                 return datetime.fromtimestamp(timestamp)
     except Exception:
-        print("executing exception")
         timestamp = os.path.getmtime(img_path)
         return datetime.fromtimestamp(timestamp)
-# date = get_datetaken(img_path=img_path)
-# print(date)
+
 
 def rename_photos(folder_path):
     """Renames all image files in *folder_path* based on the date they were taken
@@ -70,5 +68,6 @@ def rename_photos(folder_path):
 
 folder_path = r"C:\Users\Desktop\dumy folder" # Replace with your own folder path and run the command
 rename_photos(folder_path)
+
 
 
