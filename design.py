@@ -4,7 +4,6 @@ import os, pillow_heif
 from datetime import datetime
 pillow_heif.register_heif_opener()
 
-# img_path = r"C:\Users\ZEUS\Desktop\dumy folder\18-04-2025_004.jpg" #python --version
 def get_datetaken(img_path):
     """Extracts the date the photo was taken from image metadata."""
     try:
@@ -69,7 +68,7 @@ def rename_photos(folder_path):
             else:
                 print(f"Skipping '{filename}', a file named '{new_name}' already exists.")
 
-folder_path = r"C:\Users\ZEUS\Desktop\dumy folder"
-
+folder_path = r"C:\Users\Desktop\dumy folder" # Replace with your own folder path and run the command
 rename_photos(folder_path)
+
 
